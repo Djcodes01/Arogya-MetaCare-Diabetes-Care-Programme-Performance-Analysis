@@ -58,4 +58,4 @@ I used AI tools as an assistant for drafting code and queries. I checked every n
 
 ### Executive Summary
 
-![Arogya MetaCare Executive Summary](arogya metacare.png)
+![Arogya MetaCare Executive Summary](arogyametacare.png)
